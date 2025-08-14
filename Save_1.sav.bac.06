@@ -1,0 +1,8960 @@
+{
+	"Created" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CreatedWithVersion" : {
+		"__type" : "VersionData,Assembly-CSharp",
+		"value" : {
+		"mainVersion" : 0,
+		"subVersion" : 4,
+		"buildVersion" : 29,
+		"suffix" : ""
+	}
+	},
+	"GameRulesManager_RuleIndex" : {
+		"__type" : "Duckov.Rules.RuleIndex,Assembly-CSharp",
+		"value" : 0
+	},
+	"Endowment_SelectedIndex" : {
+		"__type" : "Duckov.Endowment.EndowmentIndex,Assembly-CSharp",
+		"value" : 0
+	},
+	"MultiSceneCore_Visited_Prologue_Main" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"NewGameReported" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CommonVariablesData" : {
+		"__type" : "Duckov.Utilities.CustomDataCollection,Duckov.Utilities",
+		"value" : {
+		"entries" : [
+			
+		]
+	}
+	},
+	"EconomyData" : {
+		"__type" : "Duckov.Economy.EconomyManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"money" : 14262,
+		"unlockedItems" : [
+			20,784,25,252
+		],
+		"unlockesWaitingForConfirm" : [
+			17
+		]
+	}
+	},
+	"QuestData" : {
+		"__type" : "Duckov.Quests.QuestManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"activeQuestsData" : [
+			{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 44,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "int"10
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 912,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"0
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 10,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 905,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"0
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 10,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 55,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 51,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 6,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 102,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 8,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 46,
+				"complete" : false,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "int"0
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"false
+						}
+					}
+				]
+			}
+		],
+		"historyQuestsData" : [
+			{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 21,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 65,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 4,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 8,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 9,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 26,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 7,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"1
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 27,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"1
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 909,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 10,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 30,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 31,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"3
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 24,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 36,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 103,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"5
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 35,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 45,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 8,
+						"Item2" : {
+							"__type" : "int"4
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 29,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 23,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 62,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 6,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 37,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 38,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"1
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 39,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 913,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "int"3
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 901,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 2,
+						"Item2" : null
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 801,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"0
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 43,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 6,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 0,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"3
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 2,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 5,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 47,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 902,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"3
+						}
+					},{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "int"1
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 50,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 7,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 8,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 802,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "int"0
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			},{
+				"__type" : "Duckov.Quests.Quest+SaveData,Assembly-CSharp",
+				"id" : 40,
+				"complete" : true,
+				"needInspection" : false,
+				"questGiverID" : 0,
+				"taskStatus" : [
+					{
+						"Item1" : 3,
+						"Item2" : {
+							"__type" : "int"5
+						}
+					},{
+						"Item1" : 4,
+						"Item2" : {
+							"__type" : "int"2
+						}
+					}
+				],
+				"rewardStatus" : [
+					{
+						"Item1" : 0,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 1,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					},{
+						"Item1" : 6,
+						"Item2" : {
+							"__type" : "bool"true
+						}
+					}
+				]
+			}
+		],
+		"everInspectedQuest" : [
+			21,65,7,26,4,909,0,103,36,23,27,30,24,31,43,37,35,29,45,62,901,912,40,38,39,905,913,801,47,802,902,55,50,51,102,44,46
+		]
+	}
+	},
+	"EXP_Value" : {
+		"__type" : "long",
+		"value" : 56000
+	},
+	"PerkTree_Skills" : {
+		"__type" : "Duckov.PerkTrees.PerkTree+SaveData,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"perkName" : "perk (26)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250590999522709728,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (28)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (29)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (27)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_33",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250591758334727642,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (2)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (3)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250592512832531032,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (5)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (9)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250592512891843282,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (10)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250592537415895153,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (11)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250591616348065432,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (12)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (13)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (14)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (15)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250592621701476509,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (17)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (18)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (19)",
+				"unlocking" : true,
+				"unlockingBeginTime" : 5250592654547983240,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (20)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (21)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (22)",
+				"unlocking" : true,
+				"unlockingBeginTime" : 5250592636039380899,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (23)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (24)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (25)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_30",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_31",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_32",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			}
+		]
+	}
+	},
+	"PerkTree_PhysicalTraining" : {
+		"__type" : "Duckov.PerkTrees.PerkTree+SaveData,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"perkName" : "perk (1)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250592512645510194,
+				"unlocked" : true
+			},{
+				"perkName" : "perk (4)",
+				"unlocking" : true,
+				"unlockingBeginTime" : 5250592654638307195,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (6)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (7)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (16)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk (17)",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			}
+		]
+	}
+	},
+	"PerkTree_Blueprint" : {
+		"__type" : "Duckov.PerkTrees.PerkTree+SaveData,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"perkName" : "perk_3",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_6",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_9",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_12",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_15",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_18",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_21",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_24",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_27",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_30",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_33",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_36",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_39",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			}
+		]
+	}
+	},
+	"PerkTree_StorageExpand" : {
+		"__type" : "Duckov.PerkTrees.PerkTree+SaveData,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"perkName" : "perk_1",
+				"unlocking" : false,
+				"unlockingBeginTime" : 5250591654152306209,
+				"unlocked" : true
+			},{
+				"perkName" : "perk_2",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_3",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_4",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_5",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_6",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_t_1",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_t_2",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_t_3",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_t_4",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			}
+		]
+	}
+	},
+	"PerkTree_FoodTable" : {
+		"__type" : "Duckov.PerkTrees.PerkTree+SaveData,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"perkName" : "perk_1",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_2",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_3",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_4",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_5",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			},{
+				"perkName" : "perk_6",
+				"unlocking" : false,
+				"unlockingBeginTime" : 0,
+				"unlocked" : false
+			}
+		]
+	}
+	},
+	"MasterKeys" : {
+		"__type" : "System.Collections.Generic.List`1[[Duckov.MasterKeys.MasterKeysManager+Status, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],mscorlib",
+		"value" : [
+		{
+			"id" : 155,
+			"active" : true
+		},{
+			"id" : 826,
+			"active" : true
+		},{
+			"id" : 359,
+			"active" : true
+		},{
+			"id" : 795,
+			"active" : true
+		},{
+			"id" : 442,
+			"active" : true
+		},{
+			"id" : 384,
+			"active" : true
+		},{
+			"id" : 441,
+			"active" : true
+		},{
+			"id" : 74,
+			"active" : true
+		},{
+			"id" : 360,
+			"active" : true
+		},{
+			"id" : 443,
+			"active" : true
+		},{
+			"id" : 440,
+			"active" : true
+		},{
+			"id" : 426,
+			"active" : true
+		}
+	]
+	},
+	"ItemShortcut_Data" : {
+		"__type" : "Duckov.ItemShortcut+SaveData,Assembly-CSharp",
+		"value" : {
+		"inventoryIndexes" : [
+			
+		]
+	}
+	},
+	"BuildingData" : {
+		"__type" : "Duckov.Buildings.BuildingManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"data" : [
+			{
+				"areaID" : "Base_01",
+				"buildings" : [
+					{
+						"guid" : 534998359,
+						"id" : "Workbench",
+						"coord" : {
+							"x" : -16,
+							"y" : -61
+						},
+						"rotation" : 3
+					},{
+						"guid" : 2009930186,
+						"id" : "MedicStation",
+						"coord" : {
+							"x" : -16,
+							"y" : -64
+						},
+						"rotation" : 3
+					},{
+						"guid" : 22691449,
+						"id" : "WorkbenchAdvance",
+						"coord" : {
+							"x" : -16,
+							"y" : -67
+						},
+						"rotation" : 3
+					},{
+						"guid" : 1111292734,
+						"id" : "Merchant_Equipment",
+						"coord" : {
+							"x" : -10,
+							"y" : -67
+						},
+						"rotation" : 3
+					},{
+						"guid" : 216133672,
+						"id" : "MasterKey",
+						"coord" : {
+							"x" : -8,
+							"y" : -60
+						},
+						"rotation" : 2
+					},{
+						"guid" : 875164476,
+						"id" : "Merchant_Weapon",
+						"coord" : {
+							"x" : -3,
+							"y" : -67
+						},
+						"rotation" : 1
+					},{
+						"guid" : 1926239580,
+						"id" : "Gem",
+						"coord" : {
+							"x" : -16,
+							"y" : -77
+						},
+						"rotation" : 0
+					},{
+						"guid" : 919005460,
+						"id" : "TeleportMachine",
+						"coord" : {
+							"x" : 2,
+							"y" : -65
+						},
+						"rotation" : 2
+					},{
+						"guid" : 1354349163,
+						"id" : "FoodTable",
+						"coord" : {
+							"x" : -16,
+							"y" : -72
+						},
+						"rotation" : 2
+					}
+				]
+			}
+		],
+		"tokenAmounts" : [
+			
+		]
+	}
+	},
+	"Crafting\/UnlockedFormulaIDs" : {
+		"__type" : "System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],mscorlib",
+		"value" : [
+		"1001","1002","1003","1006","1007","1009","1010","1011","1012","1013","1014","1016","1017","1018","2003","2004","2005","2115","2121","2137","2301","2302","2303","2304","2310","2312","3001","3002","3007","3008","3009"
+	]
+	},
+	"DeathList" : {
+		"__type" : "System.Collections.Generic.List`1[[Duckov.DeadBodyManager+DeathInfo, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],mscorlib",
+		"value" : [
+		{
+			"valid" : true,
+			"raidID" : 61,
+			"subSceneID" : "Level_GroundZero_1",
+			"worldPosition" : {
+				"x" : 267.071716,
+				"y" : 0.01600677,
+				"z" : 251.042084
+			},
+			"itemTreeData" : {
+				"rootInstanceID" : -2344098,
+				"entries" : [
+					{
+						"instanceID" : -2343954,
+						"typeID" : 252,
+						"variables" : [
+							{
+								"key" : "BulletCount",
+								"dataType" : 2,
+								"data" : "HgAAAA==",
+								"display" : false
+							},{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "FAC0Qg==",
+								"display" : false
+							},{
+								"key" : "IsGun",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							{
+								"position" : 0,
+								"instanceID" : -2488252
+							}
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2343970,
+						"typeID" : 305,
+						"variables" : [
+							{
+								"key" : "DurabilityLoss",
+								"dataType" : 1,
+								"data" : "w\/WoPg==",
+								"display" : false
+							},{
+								"key" : "IsMeleeWeapon",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2343984,
+						"typeID" : 42,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "\/\/8IQg==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2343994,
+						"typeID" : 34,
+						"variables" : [
+							{
+								"key" : "MaxDurability",
+								"dataType" : 1,
+								"data" : "AACgQg==",
+								"display" : false
+							},{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "uRBkQg==",
+								"display" : false
+							},{
+								"key" : "DurabilityLoss",
+								"dataType" : 1,
+								"data" : "UGdwPQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344004,
+						"typeID" : 26,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AADwQQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344012,
+						"typeID" : 37,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344022,
+						"typeID" : 436,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "DurabilityLoss",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344030,
+						"typeID" : 325,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "DurabilityLoss",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344038,
+						"typeID" : 603,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "PAAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344046,
+						"typeID" : 15,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "V3t4Qw==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344058,
+						"typeID" : 14,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344070,
+						"typeID" : 14,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344082,
+						"typeID" : 594,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "FwAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2353974,
+						"typeID" : 20,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AwAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2354232,
+						"typeID" : 10,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AwAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2358494,
+						"typeID" : 394,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2356510,
+						"typeID" : 306,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2356522,
+						"typeID" : 17,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAWQw==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2356534,
+						"typeID" : 88,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2356584,
+						"typeID" : 368,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "BgAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2354584,
+						"typeID" : 36,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2355274,
+						"typeID" : 743,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2355280,
+						"typeID" : 367,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2393174,
+						"typeID" : 13,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2355066,
+						"typeID" : 695,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "PAAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2448088,
+						"typeID" : 700,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "CgAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2448096,
+						"typeID" : 631,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "FAAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2353926,
+						"typeID" : 105,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2354244,
+						"typeID" : 84,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "AQAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2355304,
+						"typeID" : 51,
+						"variables" : [
+							{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2372532,
+						"typeID" : 36,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2372522,
+						"typeID" : 41,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "SGGIQQ==",
+								"display" : false
+							},{
+								"key" : "DurabilityLoss",
+								"dataType" : 1,
+								"data" : "pOr6Pg==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2373530,
+						"typeID" : 38,
+						"variables" : [
+							{
+								"key" : "Durability",
+								"dataType" : 1,
+								"data" : "AAAAAA==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2488252,
+						"typeID" : 594,
+						"variables" : [
+							{
+								"key" : "Count",
+								"dataType" : 2,
+								"data" : "HgAAAA==",
+								"display" : false
+							},{
+								"key" : "IsBullet",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							},{
+								"key" : "Inspected",
+								"dataType" : 3,
+								"data" : "AQ==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							
+						],
+						"inventory" : [
+							
+						],
+						"inventorySortLocks" : [
+							
+						]
+					},{
+						"instanceID" : -2344098,
+						"typeID" : 0,
+						"variables" : [
+							{
+								"key" : "CurrentEnergy",
+								"dataType" : 1,
+								"data" : "nESEQg==",
+								"display" : false
+							},{
+								"key" : "CurrentWater",
+								"dataType" : 1,
+								"data" : "FplyQg==",
+								"display" : false
+							}
+						],
+						"slotContents" : [
+							{
+								"slot" : "PrimaryWeapon",
+								"instanceID" : -2343954
+							},{
+								"slot" : "MeleeWeapon",
+								"instanceID" : -2343970
+							},{
+								"slot" : "Helmat",
+								"instanceID" : -2343984
+							},{
+								"slot" : "Armor",
+								"instanceID" : -2343994
+							},{
+								"slot" : "FaceMask",
+								"instanceID" : -2344004
+							},{
+								"slot" : "Backpack",
+								"instanceID" : -2344012
+							},{
+								"slot" : "Totem1",
+								"instanceID" : -2344022
+							},{
+								"slot" : "Totem2",
+								"instanceID" : -2344030
+							}
+						],
+						"inventory" : [
+							{
+								"position" : 0,
+								"instanceID" : -2344038
+							},{
+								"position" : 1,
+								"instanceID" : -2344046
+							},{
+								"position" : 2,
+								"instanceID" : -2344058
+							},{
+								"position" : 3,
+								"instanceID" : -2344070
+							},{
+								"position" : 4,
+								"instanceID" : -2344082
+							},{
+								"position" : 5,
+								"instanceID" : -2353974
+							},{
+								"position" : 6,
+								"instanceID" : -2354232
+							},{
+								"position" : 7,
+								"instanceID" : -2358494
+							},{
+								"position" : 8,
+								"instanceID" : -2356510
+							},{
+								"position" : 9,
+								"instanceID" : -2356522
+							},{
+								"position" : 10,
+								"instanceID" : -2356534
+							},{
+								"position" : 11,
+								"instanceID" : -2356584
+							},{
+								"position" : 12,
+								"instanceID" : -2354584
+							},{
+								"position" : 13,
+								"instanceID" : -2355274
+							},{
+								"position" : 14,
+								"instanceID" : -2355280
+							},{
+								"position" : 15,
+								"instanceID" : -2393174
+							},{
+								"position" : 16,
+								"instanceID" : -2355066
+							},{
+								"position" : 17,
+								"instanceID" : -2448088
+							},{
+								"position" : 18,
+								"instanceID" : -2448096
+							},{
+								"position" : 19,
+								"instanceID" : -2353926
+							},{
+								"position" : 20,
+								"instanceID" : -2354244
+							},{
+								"position" : 21,
+								"instanceID" : -2355304
+							},{
+								"position" : 22,
+								"instanceID" : -2372532
+							},{
+								"position" : 23,
+								"instanceID" : -2372522
+							},{
+								"position" : 24,
+								"instanceID" : -2373530
+							}
+						],
+						"inventorySortLocks" : [
+							
+						]
+					}
+				]
+			},
+			"spawned" : false,
+			"touched" : false
+		}
+	]
+	},
+	"BlackMarket_Data" : {
+		"__type" : "Duckov.BlackMarkets.BlackMarket+SaveData,Assembly-CSharp",
+		"value" : {
+		"valid" : true,
+		"lastRefreshedTimeRaw" : 5250592660380951341,
+		"refreshChance" : 1,
+		"demands" : [
+			{
+				"itemID" : 622,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 5
+			},{
+				"itemID" : 467,
+				"remaining" : 1,
+				"priceFactor" : 0.75,
+				"batchCount" : 3
+			},{
+				"itemID" : 68,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 5
+			},{
+				"itemID" : 428,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 5
+			},{
+				"itemID" : 56,
+				"remaining" : 1,
+				"priceFactor" : 0.75,
+				"batchCount" : 1
+			},{
+				"itemID" : 61,
+				"remaining" : 1,
+				"priceFactor" : 0.75,
+				"batchCount" : 1
+			},{
+				"itemID" : 688,
+				"remaining" : 1,
+				"priceFactor" : 8,
+				"batchCount" : 1
+			},{
+				"itemID" : 121,
+				"remaining" : 1,
+				"priceFactor" : 0.75,
+				"batchCount" : 1
+			}
+		],
+		"supplies" : [
+			{
+				"itemID" : 154,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 1
+			},{
+				"itemID" : 612,
+				"remaining" : 1,
+				"priceFactor" : 1,
+				"batchCount" : 1
+			},{
+				"itemID" : 67,
+				"remaining" : 1,
+				"priceFactor" : 1,
+				"batchCount" : 1
+			},{
+				"itemID" : 371,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 1
+			},{
+				"itemID" : 305,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 1
+			},{
+				"itemID" : 476,
+				"remaining" : 1,
+				"priceFactor" : 2,
+				"batchCount" : 1
+			},{
+				"itemID" : 660,
+				"remaining" : 1,
+				"priceFactor" : 1,
+				"batchCount" : 1
+			},{
+				"itemID" : 66,
+				"remaining" : 1,
+				"priceFactor" : 0.8,
+				"batchCount" : 1
+			}
+		]
+	}
+	},
+	"GameClock" : {
+		"__type" : "GameClock+SaveData,Assembly-CSharp",
+		"value" : {
+		"days" : 26,
+		"secondsOfDay" : 34263.767225965858,
+		"realTimePlayedTicks" : 175362180000
+	}
+	},
+	"ItemWishlist_Manual" : {
+		"__type" : "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]],mscorlib",
+		"value" : [
+		
+	]
+	},
+	"WeatherManagerData" : {
+		"__type" : "Duckov.Weathers.WeatherManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"valid" : true,
+		"seed" : 83938
+	}
+	},
+	"BeaconManager" : {
+		"__type" : "Duckvo.Beacons.BeaconManager+Data,Assembly-CSharp",
+		"value" : {
+		"entries" : [
+			{
+				"beaconID" : "Level_GroundZero_Main"
+			},{
+				"beaconID" : "Level_HiddenWarehouse_Main"
+			}
+		]
+	}
+	},
+	"PlayerStorage_Buffer" : {
+		"__type" : "System.Collections.Generic.List`1[[ItemStatsSystem.Data.ItemTreeData, ItemStatsSystem, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]],mscorlib",
+		"value" : [
+		
+	]
+	},
+	"Inventory\/Inventory_Safe" : {
+		"__type" : "ItemStatsSystem.Data.InventoryData,ItemStatsSystem",
+		"value" : {
+		"capacity" : 1,
+		"entries" : [
+			
+		],
+		"lockedIndexes" : [
+			
+		]
+	}
+	},
+	"SaveTime" : {
+		"__type" : "long",
+		"value" : 5250592660382225790
+	},
+	"IsOldGame" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Prologue_1" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CutScene_DreamCustomFace" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CustomFace_MainCharacter" : {
+		"__type" : "CustomFaceSettingData,Assembly-CSharp",
+		"value" : {
+		"savedSetting" : true,
+		"headSetting" : {
+			"mainColor" : {
+				"r" : 0.5529412,
+				"g" : 0.431372553,
+				"b" : 0.3882353,
+				"a" : 1
+			},
+			"headScaleOffset" : -0.246021152,
+			"foreheadHeight" : 0,
+			"foreheadRound" : 1
+		},
+		"hairID" : 0,
+		"hairInfo" : {
+			"radius" : 0,
+			"color" : {
+				"r" : 1,
+				"g" : 0.3146315,
+				"b" : 0.176470578,
+				"a" : 1
+			},
+			"height" : 0,
+			"heightOffset" : 0,
+			"scale" : 1,
+			"twist" : 0,
+			"distanceAngle" : 0,
+			"leftRightAngle" : 0
+		},
+		"eyeID" : 7,
+		"eyeInfo" : {
+			"radius" : 0.23,
+			"color" : {
+				"r" : 0.9137255,
+				"g" : 0.117647059,
+				"b" : 0.3882353,
+				"a" : 1
+			},
+			"height" : 0.0622501746,
+			"heightOffset" : 0,
+			"scale" : 1.02888381,
+			"twist" : -5.766122,
+			"distanceAngle" : 57.0704765,
+			"leftRightAngle" : 0
+		},
+		"eyebrowID" : 2,
+		"eyebrowInfo" : {
+			"radius" : 0.23,
+			"color" : {
+				"r" : 0,
+				"g" : 0,
+				"b" : 0,
+				"a" : 1
+			},
+			"height" : 0.09380326,
+			"heightOffset" : 0.0622501746,
+			"scale" : 1.23705161,
+			"twist" : 0,
+			"distanceAngle" : 38.3013573,
+			"leftRightAngle" : 0
+		},
+		"mouthID" : 2,
+		"mouthInfo" : {
+			"radius" : 0.23,
+			"color" : {
+				"r" : 1,
+				"g" : 0.75686276,
+				"b" : 0.02745098,
+				"a" : 1
+			},
+			"height" : 0.0335528627,
+			"heightOffset" : 0,
+			"scale" : 0.334213644,
+			"twist" : 0,
+			"distanceAngle" : 0,
+			"leftRightAngle" : 1.28136277
+		},
+		"tailID" : 0,
+		"tailInfo" : {
+			"radius" : 0,
+			"color" : {
+				"r" : 1,
+				"g" : 0.734873056,
+				"b" : 0.23113209,
+				"a" : 1
+			},
+			"height" : 0,
+			"heightOffset" : 0,
+			"scale" : 1,
+			"twist" : 0,
+			"distanceAngle" : 0,
+			"leftRightAngle" : 0
+		},
+		"footID" : 0,
+		"footInfo" : {
+			"radius" : 0,
+			"color" : {
+				"r" : 1,
+				"g" : 0.403173953,
+				"b" : 0.2028302,
+				"a" : 1
+			},
+			"height" : 0,
+			"heightOffset" : 0,
+			"scale" : 0.775761962,
+			"twist" : 0,
+			"distanceAngle" : 0,
+			"leftRightAngle" : 0
+		},
+		"wingID" : 0,
+		"wingInfo" : {
+			"radius" : 0,
+			"color" : {
+				"r" : 0.5529412,
+				"g" : 0.431372553,
+				"b" : 0.3882353,
+				"a" : 1
+			},
+			"height" : 0,
+			"heightOffset" : 0,
+			"scale" : 1.00961018,
+			"twist" : 0,
+			"distanceAngle" : 0,
+			"leftRightAngle" : 0
+		}
+	}
+	},
+	"CutScene_DreamGoOut" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"Item\/MainCharacterItemData" : {
+		"__type" : "ItemStatsSystem.Data.ItemTreeData,ItemStatsSystem",
+		"value" : {
+		"rootInstanceID" : -2344098,
+		"entries" : [
+			{
+				"instanceID" : -2343970,
+				"typeID" : 305,
+				"variables" : [
+					{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "w\/WoPg==",
+						"display" : false
+					},{
+						"key" : "IsMeleeWeapon",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344022,
+				"typeID" : 436,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344030,
+				"typeID" : 325,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344098,
+				"typeID" : 0,
+				"variables" : [
+					{
+						"key" : "CurrentEnergy",
+						"dataType" : 1,
+						"data" : "nESEQg==",
+						"display" : false
+					},{
+						"key" : "CurrentWater",
+						"dataType" : 1,
+						"data" : "FplyQg==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					{
+						"slot" : "MeleeWeapon",
+						"instanceID" : -2343970
+					},{
+						"slot" : "Totem1",
+						"instanceID" : -2344022
+					},{
+						"slot" : "Totem2",
+						"instanceID" : -2344030
+					}
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			}
+		]
+	}
+	},
+	"MainCharacterHealth" : {
+		"__type" : "float",
+		"value" : 0
+	},
+	"MapMarkerManager_Prologue_Main" : {
+		"__type" : "Duckov.MiniMaps.MapMarkerManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"mainSceneName" : null,
+		"pois" : [
+			
+		]
+	}
+	},
+	"BitcoinMiner_Data" : {
+		"__type" : "Duckov.Bitcoins.BitcoinMiner+SaveData,Assembly-CSharp",
+		"value" : {
+		"itemData" : {
+			"rootInstanceID" : -2343942,
+			"entries" : [
+				{
+					"instanceID" : -2343942,
+					"typeID" : 397,
+					"variables" : [
+						
+					],
+					"slotContents" : [
+						
+					],
+					"inventory" : [
+						
+					],
+					"inventorySortLocks" : [
+						
+					]
+				}
+			]
+		},
+		"work" : 0,
+		"cachedPerformance" : 0,
+		"lastUpdateDateTimeRaw" : 5250592660380951341
+	}
+	},
+	"MultiSceneCore_Visited_Level_Guide_Main" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Level_Guide_1" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CutScene_Guide_Intro" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CutScene_Guide_Intro2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"RaidInfo" : {
+		"__type" : "RaidUtilities+RaidInfo,Assembly-CSharp",
+		"value" : {
+		"valid" : true,
+		"ID" : 61,
+		"dead" : true,
+		"ended" : true,
+		"raidBeginTime" : 2151.81348,
+		"raidEndTime" : 2484.59839,
+		"totalTime" : 332.7849,
+		"expOnBegan" : 55200,
+		"expOnEnd" : 56000,
+		"expGained" : 800
+	}
+	},
+	"DeadCharacterToken" : {
+		"__type" : "uint",
+		"value" : 25
+	},
+	"Item\/LastDeadCharacter" : {
+		"__type" : "ItemStatsSystem.Data.ItemTreeData,ItemStatsSystem",
+		"value" : {
+		"rootInstanceID" : -2344098,
+		"entries" : [
+			{
+				"instanceID" : -2343954,
+				"typeID" : 252,
+				"variables" : [
+					{
+						"key" : "BulletCount",
+						"dataType" : 2,
+						"data" : "HgAAAA==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "FAC0Qg==",
+						"display" : false
+					},{
+						"key" : "IsGun",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					{
+						"position" : 0,
+						"instanceID" : -2488252
+					}
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2343970,
+				"typeID" : 305,
+				"variables" : [
+					{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "w\/WoPg==",
+						"display" : false
+					},{
+						"key" : "IsMeleeWeapon",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2343984,
+				"typeID" : 42,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "\/\/8IQg==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2343994,
+				"typeID" : 34,
+				"variables" : [
+					{
+						"key" : "MaxDurability",
+						"dataType" : 1,
+						"data" : "AACgQg==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "uRBkQg==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "UGdwPQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344004,
+				"typeID" : 26,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AADwQQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344012,
+				"typeID" : 37,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344022,
+				"typeID" : 436,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344030,
+				"typeID" : 325,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344038,
+				"typeID" : 603,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "PAAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344046,
+				"typeID" : 15,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "V3t4Qw==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344058,
+				"typeID" : 14,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344070,
+				"typeID" : 14,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344082,
+				"typeID" : 594,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "FwAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2353974,
+				"typeID" : 20,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AwAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2354232,
+				"typeID" : 10,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AwAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2358494,
+				"typeID" : 394,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2356510,
+				"typeID" : 306,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2356522,
+				"typeID" : 17,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAWQw==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2356534,
+				"typeID" : 88,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2356584,
+				"typeID" : 368,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "BgAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2354584,
+				"typeID" : 36,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2355274,
+				"typeID" : 743,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2355280,
+				"typeID" : 367,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2393174,
+				"typeID" : 13,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2355066,
+				"typeID" : 695,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "PAAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2448088,
+				"typeID" : 700,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "CgAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2448096,
+				"typeID" : 631,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "FAAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2353926,
+				"typeID" : 105,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2354244,
+				"typeID" : 84,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "AQAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2355304,
+				"typeID" : 51,
+				"variables" : [
+					{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2372532,
+				"typeID" : 36,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2372522,
+				"typeID" : 41,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "SGGIQQ==",
+						"display" : false
+					},{
+						"key" : "DurabilityLoss",
+						"dataType" : 1,
+						"data" : "pOr6Pg==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2373530,
+				"typeID" : 38,
+				"variables" : [
+					{
+						"key" : "Durability",
+						"dataType" : 1,
+						"data" : "AAAAAA==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2488252,
+				"typeID" : 594,
+				"variables" : [
+					{
+						"key" : "Count",
+						"dataType" : 2,
+						"data" : "HgAAAA==",
+						"display" : false
+					},{
+						"key" : "IsBullet",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					},{
+						"key" : "Inspected",
+						"dataType" : 3,
+						"data" : "AQ==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					
+				],
+				"inventory" : [
+					
+				],
+				"inventorySortLocks" : [
+					
+				]
+			},{
+				"instanceID" : -2344098,
+				"typeID" : 0,
+				"variables" : [
+					{
+						"key" : "CurrentEnergy",
+						"dataType" : 1,
+						"data" : "nESEQg==",
+						"display" : false
+					},{
+						"key" : "CurrentWater",
+						"dataType" : 1,
+						"data" : "FplyQg==",
+						"display" : false
+					}
+				],
+				"slotContents" : [
+					{
+						"slot" : "PrimaryWeapon",
+						"instanceID" : -2343954
+					},{
+						"slot" : "MeleeWeapon",
+						"instanceID" : -2343970
+					},{
+						"slot" : "Helmat",
+						"instanceID" : -2343984
+					},{
+						"slot" : "Armor",
+						"instanceID" : -2343994
+					},{
+						"slot" : "FaceMask",
+						"instanceID" : -2344004
+					},{
+						"slot" : "Backpack",
+						"instanceID" : -2344012
+					},{
+						"slot" : "Totem1",
+						"instanceID" : -2344022
+					},{
+						"slot" : "Totem2",
+						"instanceID" : -2344030
+					}
+				],
+				"inventory" : [
+					{
+						"position" : 0,
+						"instanceID" : -2344038
+					},{
+						"position" : 1,
+						"instanceID" : -2344046
+					},{
+						"position" : 2,
+						"instanceID" : -2344058
+					},{
+						"position" : 3,
+						"instanceID" : -2344070
+					},{
+						"position" : 4,
+						"instanceID" : -2344082
+					},{
+						"position" : 5,
+						"instanceID" : -2353974
+					},{
+						"position" : 6,
+						"instanceID" : -2354232
+					},{
+						"position" : 7,
+						"instanceID" : -2358494
+					},{
+						"position" : 8,
+						"instanceID" : -2356510
+					},{
+						"position" : 9,
+						"instanceID" : -2356522
+					},{
+						"position" : 10,
+						"instanceID" : -2356534
+					},{
+						"position" : 11,
+						"instanceID" : -2356584
+					},{
+						"position" : 12,
+						"instanceID" : -2354584
+					},{
+						"position" : 13,
+						"instanceID" : -2355274
+					},{
+						"position" : 14,
+						"instanceID" : -2355280
+					},{
+						"position" : 15,
+						"instanceID" : -2393174
+					},{
+						"position" : 16,
+						"instanceID" : -2355066
+					},{
+						"position" : 17,
+						"instanceID" : -2448088
+					},{
+						"position" : 18,
+						"instanceID" : -2448096
+					},{
+						"position" : 19,
+						"instanceID" : -2353926
+					},{
+						"position" : 20,
+						"instanceID" : -2354244
+					},{
+						"position" : 21,
+						"instanceID" : -2355304
+					},{
+						"position" : 22,
+						"instanceID" : -2372532
+					},{
+						"position" : 23,
+						"instanceID" : -2372522
+					},{
+						"position" : 24,
+						"instanceID" : -2373530
+					}
+				],
+				"inventorySortLocks" : [
+					
+				]
+			}
+		]
+	}
+	},
+	"MultiSceneCore_Visited_Level_Guide_2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"FirstTimeToBaseTimeSetted" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Base" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Base_SceneV2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"Inventory\/PlayerStorage" : {
+		"__type" : "ItemStatsSystem.Data.InventoryData,ItemStatsSystem",
+		"value" : {
+		"capacity" : 135,
+		"entries" : [
+			{
+				"inventoryPosition" : 0,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875834,
+					"entries" : [
+						{
+							"instanceID" : -1875834,
+							"typeID" : 32,
+							"variables" : [
+								{
+									"key" : "MaxDurability",
+									"dataType" : 1,
+									"data" : "AABIQg==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAA0Qg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 1,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875872,
+					"entries" : [
+						{
+							"instanceID" : -1875872,
+							"typeID" : 33,
+							"variables" : [
+								{
+									"key" : "MaxDurability",
+									"dataType" : 1,
+									"data" : "AABwQg==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AABwQg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 2,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876258,
+					"entries" : [
+						{
+							"instanceID" : -1876258,
+							"typeID" : 33,
+							"variables" : [
+								{
+									"key" : "MaxDurability",
+									"dataType" : 1,
+									"data" : "AABwQg==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "8MMTQg==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "4uBCPg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 3,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875938,
+					"entries" : [
+						{
+							"instanceID" : -1875938,
+							"typeID" : 33,
+							"variables" : [
+								{
+									"key" : "MaxDurability",
+									"dataType" : 1,
+									"data" : "AABwQg==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "GK4PQg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 4,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876504,
+					"entries" : [
+						{
+							"instanceID" : -1876504,
+							"typeID" : 790,
+							"variables" : [
+								{
+									"key" : "MaxDurability",
+									"dataType" : 1,
+									"data" : "AABIQg==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "R2OrQQ==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "+BLxPg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 5,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875972,
+					"entries" : [
+						{
+							"instanceID" : -1875972,
+							"typeID" : 36,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 6,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876666,
+					"entries" : [
+						{
+							"instanceID" : -1876666,
+							"typeID" : 37,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 8,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876122,
+					"entries" : [
+						{
+							"instanceID" : -1876122,
+							"typeID" : 595,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "JQAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 9,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875898,
+					"entries" : [
+						{
+							"instanceID" : -1875898,
+							"typeID" : 597,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "HAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 10,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875920,
+					"entries" : [
+						{
+							"instanceID" : -1875920,
+							"typeID" : 602,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "KwAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 11,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876150,
+					"entries" : [
+						{
+							"instanceID" : -1876150,
+							"typeID" : 604,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "HgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 12,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875948,
+					"entries" : [
+						{
+							"instanceID" : -1875948,
+							"typeID" : 612,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "eAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 13,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875964,
+					"entries" : [
+						{
+							"instanceID" : -1875964,
+							"typeID" : 613,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "HgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 14,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875982,
+					"entries" : [
+						{
+							"instanceID" : -1875982,
+							"typeID" : 621,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 15,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875998,
+					"entries" : [
+						{
+							"instanceID" : -1875998,
+							"typeID" : 630,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "QwAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 16,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876390,
+					"entries" : [
+						{
+							"instanceID" : -1876390,
+							"typeID" : 631,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "UAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 17,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876014,
+					"entries" : [
+						{
+							"instanceID" : -1876014,
+							"typeID" : 631,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "DQAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 18,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876030,
+					"entries" : [
+						{
+							"instanceID" : -1876030,
+							"typeID" : 640,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 19,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876074,
+					"entries" : [
+						{
+							"instanceID" : -1876074,
+							"typeID" : 698,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "HgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 20,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876094,
+					"entries" : [
+						{
+							"instanceID" : -1876094,
+							"typeID" : 700,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 21,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876114,
+					"entries" : [
+						{
+							"instanceID" : -1876114,
+							"typeID" : 704,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CwAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 22,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876142,
+					"entries" : [
+						{
+							"instanceID" : -1876142,
+							"typeID" : 707,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 23,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876166,
+					"entries" : [
+						{
+							"instanceID" : -1876166,
+							"typeID" : 708,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 24,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876710,
+					"entries" : [
+						{
+							"instanceID" : -1876710,
+							"typeID" : 50,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 25,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876182,
+					"entries" : [
+						{
+							"instanceID" : -1876182,
+							"typeID" : 52,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 26,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876194,
+					"entries" : [
+						{
+							"instanceID" : -1876194,
+							"typeID" : 128,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 27,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876206,
+					"entries" : [
+						{
+							"instanceID" : -1876206,
+							"typeID" : 131,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 28,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876218,
+					"entries" : [
+						{
+							"instanceID" : -1876218,
+							"typeID" : 833,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 29,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876224,
+					"entries" : [
+						{
+							"instanceID" : -1876224,
+							"typeID" : 833,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 30,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876236,
+					"entries" : [
+						{
+							"instanceID" : -1876236,
+							"typeID" : 8,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 31,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876268,
+					"entries" : [
+						{
+							"instanceID" : -1876268,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 32,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876278,
+					"entries" : [
+						{
+							"instanceID" : -1876278,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 33,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876288,
+					"entries" : [
+						{
+							"instanceID" : -1876288,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 34,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876298,
+					"entries" : [
+						{
+							"instanceID" : -1876298,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 35,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876308,
+					"entries" : [
+						{
+							"instanceID" : -1876308,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 36,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876410,
+					"entries" : [
+						{
+							"instanceID" : -1876410,
+							"typeID" : 328,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 37,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876326,
+					"entries" : [
+						{
+							"instanceID" : -1876326,
+							"typeID" : 336,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 38,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876348,
+					"entries" : [
+						{
+							"instanceID" : -1876348,
+							"typeID" : 337,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 39,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876342,
+					"entries" : [
+						{
+							"instanceID" : -1876342,
+							"typeID" : 337,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 40,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876366,
+					"entries" : [
+						{
+							"instanceID" : -1876366,
+							"typeID" : 339,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 41,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876372,
+					"entries" : [
+						{
+							"instanceID" : -1876372,
+							"typeID" : 339,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 42,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876398,
+					"entries" : [
+						{
+							"instanceID" : -1876398,
+							"typeID" : 340,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 43,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876420,
+					"entries" : [
+						{
+							"instanceID" : -1876420,
+							"typeID" : 23,
+							"variables" : [
+								{
+									"key" : "IsSkill",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 44,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876450,
+					"entries" : [
+						{
+							"instanceID" : -1876450,
+							"typeID" : 13,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 45,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876440,
+					"entries" : [
+						{
+							"instanceID" : -1876440,
+							"typeID" : 13,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 46,
+				"itemTreeData" : {
+					"rootInstanceID" : -1938964,
+					"entries" : [
+						{
+							"instanceID" : -1938964,
+							"typeID" : 14,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 47,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876470,
+					"entries" : [
+						{
+							"instanceID" : -1876470,
+							"typeID" : 18,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 48,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876486,
+					"entries" : [
+						{
+							"instanceID" : -1876486,
+							"typeID" : 22,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 49,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876492,
+					"entries" : [
+						{
+							"instanceID" : -1876492,
+							"typeID" : 22,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 50,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876498,
+					"entries" : [
+						{
+							"instanceID" : -1876498,
+							"typeID" : 22,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 51,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876514,
+					"entries" : [
+						{
+							"instanceID" : -1876514,
+							"typeID" : 70,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 52,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876332,
+					"entries" : [
+						{
+							"instanceID" : -1876332,
+							"typeID" : 107,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 53,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876102,
+					"entries" : [
+						{
+							"instanceID" : -1876102,
+							"typeID" : 133,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 54,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876242,
+					"entries" : [
+						{
+							"instanceID" : -1876524,
+							"typeID" : 455,
+							"variables" : [
+								{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1876534,
+							"typeID" : 603,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "HgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1876242,
+							"typeID" : 238,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "HgAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "pJnlQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								{
+									"slot" : "Grip",
+									"instanceID" : -1876524
+								}
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1876534
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 55,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876740,
+					"entries" : [
+						{
+							"instanceID" : -1876740,
+							"typeID" : 41,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "3oyQQQ==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "RH4MPg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 56,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876676,
+					"entries" : [
+						{
+							"instanceID" : -1876676,
+							"typeID" : 424,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 57,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876682,
+					"entries" : [
+						{
+							"instanceID" : -1876682,
+							"typeID" : 424,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 58,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876688,
+					"entries" : [
+						{
+							"instanceID" : -1876688,
+							"typeID" : 425,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 59,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876702,
+					"entries" : [
+						{
+							"instanceID" : -1876702,
+							"typeID" : 79,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 60,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876728,
+					"entries" : [
+						{
+							"instanceID" : -1876728,
+							"typeID" : 10,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 61,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876716,
+					"entries" : [
+						{
+							"instanceID" : -1876716,
+							"typeID" : 10,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 62,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876130,
+					"entries" : [
+						{
+							"instanceID" : -1876130,
+							"typeID" : 10,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 63,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876082,
+					"entries" : [
+						{
+							"instanceID" : -1876082,
+							"typeID" : 10,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 64,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876378,
+					"entries" : [
+						{
+							"instanceID" : -1876378,
+							"typeID" : 16,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AABIQw==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 65,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876038,
+					"entries" : [
+						{
+							"instanceID" : -1876038,
+							"typeID" : 17,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAAWQw==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 66,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876050,
+					"entries" : [
+						{
+							"instanceID" : -1876050,
+							"typeID" : 17,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AADIQg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 67,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876062,
+					"entries" : [
+						{
+							"instanceID" : -1876062,
+							"typeID" : 17,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAD6Qg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 68,
+				"itemTreeData" : {
+					"rootInstanceID" : -1887860,
+					"entries" : [
+						{
+							"instanceID" : -1887860,
+							"typeID" : 17,
+							"variables" : [
+								{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AAAWQw==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 69,
+				"itemTreeData" : {
+					"rootInstanceID" : -1877236,
+					"entries" : [
+						{
+							"instanceID" : -1877236,
+							"typeID" : 88,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 70,
+				"itemTreeData" : {
+					"rootInstanceID" : -1877230,
+					"entries" : [
+						{
+							"instanceID" : -1877230,
+							"typeID" : 88,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 71,
+				"itemTreeData" : {
+					"rootInstanceID" : -1885242,
+					"entries" : [
+						{
+							"instanceID" : -1885242,
+							"typeID" : 89,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 72,
+				"itemTreeData" : {
+					"rootInstanceID" : -1885248,
+					"entries" : [
+						{
+							"instanceID" : -1885248,
+							"typeID" : 89,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 73,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888374,
+					"entries" : [
+						{
+							"instanceID" : -1888374,
+							"typeID" : 89,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 74,
+				"itemTreeData" : {
+					"rootInstanceID" : -1885642,
+					"entries" : [
+						{
+							"instanceID" : -1885642,
+							"typeID" : 136,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 75,
+				"itemTreeData" : {
+					"rootInstanceID" : -1887828,
+					"entries" : [
+						{
+							"instanceID" : -1887828,
+							"typeID" : 331,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 76,
+				"itemTreeData" : {
+					"rootInstanceID" : -1938872,
+					"entries" : [
+						{
+							"instanceID" : -1938872,
+							"typeID" : 409,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 77,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888476,
+					"entries" : [
+						{
+							"instanceID" : -1888476,
+							"typeID" : 797,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 78,
+				"itemTreeData" : {
+					"rootInstanceID" : -1887834,
+					"entries" : [
+						{
+							"instanceID" : -1887834,
+							"typeID" : 856,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 79,
+				"itemTreeData" : {
+					"rootInstanceID" : -1887848,
+					"entries" : [
+						{
+							"instanceID" : -1887848,
+							"typeID" : 875,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 81,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876480,
+					"entries" : [
+						{
+							"instanceID" : -1876480,
+							"typeID" : 309,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 82,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888268,
+					"entries" : [
+						{
+							"instanceID" : -1888268,
+							"typeID" : 368,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 83,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888334,
+					"entries" : [
+						{
+							"instanceID" : -1888334,
+							"typeID" : 445,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 84,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888340,
+					"entries" : [
+						{
+							"instanceID" : -1888340,
+							"typeID" : 25,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 85,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888348,
+					"entries" : [
+						{
+							"instanceID" : -1888348,
+							"typeID" : 25,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 86,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888356,
+					"entries" : [
+						{
+							"instanceID" : -1888356,
+							"typeID" : 28,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 87,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876174,
+					"entries" : [
+						{
+							"instanceID" : -1876174,
+							"typeID" : 31,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 88,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888362,
+					"entries" : [
+						{
+							"instanceID" : -1888362,
+							"typeID" : 87,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 89,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888368,
+					"entries" : [
+						{
+							"instanceID" : -1888368,
+							"typeID" : 91,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 90,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888488,
+					"entries" : [
+						{
+							"instanceID" : -1888488,
+							"typeID" : 98,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 91,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888380,
+					"entries" : [
+						{
+							"instanceID" : -1888380,
+							"typeID" : 101,
+							"variables" : [
+								{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 92,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888392,
+					"entries" : [
+						{
+							"instanceID" : -1888392,
+							"typeID" : 332,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 93,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888398,
+					"entries" : [
+						{
+							"instanceID" : -1888398,
+							"typeID" : 333,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "BAAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 94,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888404,
+					"entries" : [
+						{
+							"instanceID" : -1888404,
+							"typeID" : 334,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 95,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888410,
+					"entries" : [
+						{
+							"instanceID" : -1888410,
+							"typeID" : 335,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 96,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888422,
+					"entries" : [
+						{
+							"instanceID" : -1888422,
+							"typeID" : 361,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 97,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888416,
+					"entries" : [
+						{
+							"instanceID" : -1888416,
+							"typeID" : 361,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "CQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 98,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888428,
+					"entries" : [
+						{
+							"instanceID" : -1888428,
+							"typeID" : 362,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AwAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 100,
+				"itemTreeData" : {
+					"rootInstanceID" : -1876188,
+					"entries" : [
+						{
+							"instanceID" : -1876188,
+							"typeID" : 367,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 101,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888440,
+					"entries" : [
+						{
+							"instanceID" : -1888440,
+							"typeID" : 662,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AQAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 102,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888446,
+					"entries" : [
+						{
+							"instanceID" : -1888446,
+							"typeID" : 663,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 103,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888460,
+					"entries" : [
+						{
+							"instanceID" : -1888452,
+							"typeID" : 603,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "FQAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1888460,
+							"typeID" : 238,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "FQAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "heviQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1888452
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 104,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888508,
+					"entries" : [
+						{
+							"instanceID" : -1888500,
+							"typeID" : 603,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "DAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1888508,
+							"typeID" : 240,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "DAAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "7l6NQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "SCtXPg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1888500
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 105,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875882,
+					"entries" : [
+						{
+							"instanceID" : -1875882,
+							"typeID" : 327,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "AAAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "AADIQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 106,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888532,
+					"entries" : [
+						{
+							"instanceID" : -1888524,
+							"typeID" : 603,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "GAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1888532,
+							"typeID" : 653,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "GAAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "td45Qg==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "oHPBPQ==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1888524
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 107,
+				"itemTreeData" : {
+					"rootInstanceID" : -1875856,
+					"entries" : [
+						{
+							"instanceID" : -1876542,
+							"typeID" : 594,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "FAAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1875856,
+							"typeID" : 655,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "FAAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "K1IbQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "h5r1Pg==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1876542
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			},{
+				"inventoryPosition" : 108,
+				"itemTreeData" : {
+					"rootInstanceID" : -1888556,
+					"entries" : [
+						{
+							"instanceID" : -1888548,
+							"typeID" : 630,
+							"variables" : [
+								{
+									"key" : "Count",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "IsBullet",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								
+							],
+							"inventorySortLocks" : [
+								
+							]
+						},{
+							"instanceID" : -1888556,
+							"typeID" : 657,
+							"variables" : [
+								{
+									"key" : "BulletCount",
+									"dataType" : 2,
+									"data" : "AgAAAA==",
+									"display" : false
+								},{
+									"key" : "Durability",
+									"dataType" : 1,
+									"data" : "8gQkQg==",
+									"display" : false
+								},{
+									"key" : "IsGun",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								},{
+									"key" : "DurabilityLoss",
+									"dataType" : 1,
+									"data" : "EwcXPw==",
+									"display" : false
+								},{
+									"key" : "Inspected",
+									"dataType" : 3,
+									"data" : "AQ==",
+									"display" : false
+								}
+							],
+							"slotContents" : [
+								
+							],
+							"inventory" : [
+								{
+									"position" : 0,
+									"instanceID" : -1888548
+								}
+							],
+							"inventorySortLocks" : [
+								
+							]
+						}
+					]
+				}
+			}
+		],
+		"lockedIndexes" : [
+			
+		]
+	}
+	},
+	"StockShop_Merchant_Normal" : {
+		"__type" : "Duckov.Economy.StockShop+SaveData,Assembly-CSharp",
+		"value" : {
+		"lastTimeRefreshedStock" : 5250592653557595287,
+		"stockCounts" : [
+			{
+				"itemTypeID" : 389,
+				"stock" : 1
+			},{
+				"itemTypeID" : 784,
+				"stock" : 2
+			},{
+				"itemTypeID" : 252,
+				"stock" : 2
+			},{
+				"itemTypeID" : 240,
+				"stock" : 1
+			},{
+				"itemTypeID" : 10,
+				"stock" : 3
+			},{
+				"itemTypeID" : 105,
+				"stock" : 2
+			},{
+				"itemTypeID" : 84,
+				"stock" : 2
+			},{
+				"itemTypeID" : 428,
+				"stock" : 3
+			},{
+				"itemTypeID" : 13,
+				"stock" : 2
+			},{
+				"itemTypeID" : 22,
+				"stock" : 2
+			},{
+				"itemTypeID" : 87,
+				"stock" : 2
+			},{
+				"itemTypeID" : 20,
+				"stock" : 2
+			},{
+				"itemTypeID" : 17,
+				"stock" : 3
+			},{
+				"itemTypeID" : 16,
+				"stock" : 2
+			},{
+				"itemTypeID" : 15,
+				"stock" : 1
+			},{
+				"itemTypeID" : 136,
+				"stock" : 2
+			},{
+				"itemTypeID" : 137,
+				"stock" : 2
+			},{
+				"itemTypeID" : 398,
+				"stock" : 2
+			},{
+				"itemTypeID" : 298,
+				"stock" : 4
+			},{
+				"itemTypeID" : 91,
+				"stock" : 1
+			},{
+				"itemTypeID" : 96,
+				"stock" : 1
+			},{
+				"itemTypeID" : 332,
+				"stock" : 3
+			},{
+				"itemTypeID" : 28,
+				"stock" : 3
+			},{
+				"itemTypeID" : 30,
+				"stock" : 1
+			},{
+				"itemTypeID" : 333,
+				"stock" : 3
+			},{
+				"itemTypeID" : 335,
+				"stock" : 3
+			},{
+				"itemTypeID" : 740,
+				"stock" : 1
+			},{
+				"itemTypeID" : 32,
+				"stock" : 1
+			},{
+				"itemTypeID" : 41,
+				"stock" : 1
+			},{
+				"itemTypeID" : 129,
+				"stock" : 1
+			},{
+				"itemTypeID" : 36,
+				"stock" : 1
+			},{
+				"itemTypeID" : 594,
+				"stock" : 2
+			},{
+				"itemTypeID" : 603,
+				"stock" : 2
+			},{
+				"itemTypeID" : 380,
+				"stock" : 1
+			},{
+				"itemTypeID" : 384,
+				"stock" : 1
+			},{
+				"itemTypeID" : 94,
+				"stock" : 1
+			},{
+				"itemTypeID" : 424,
+				"stock" : 1
+			},{
+				"itemTypeID" : 444,
+				"stock" : 3
+			},{
+				"itemTypeID" : 133,
+				"stock" : 3
+			},{
+				"itemTypeID" : 746,
+				"stock" : 9
+			},{
+				"itemTypeID" : 749,
+				"stock" : 1
+			},{
+				"itemTypeID" : 793,
+				"stock" : 1
+			},{
+				"itemTypeID" : 794,
+				"stock" : 1
+			},{
+				"itemTypeID" : 290,
+				"stock" : 1
+			},{
+				"itemTypeID" : 754,
+				"stock" : 1
+			},{
+				"itemTypeID" : 849,
+				"stock" : 1
+			},{
+				"itemTypeID" : 865,
+				"stock" : 1
+			},{
+				"itemTypeID" : 866,
+				"stock" : 1
+			},{
+				"itemTypeID" : 873,
+				"stock" : 1
+			},{
+				"itemTypeID" : 868,
+				"stock" : 1
+			}
+		]
+	}
+	},
+	"BaseBGMSelector" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"CutScene_Base_Intro" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Base_SceneV2_2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_GroundZero_ManHole" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Level_GroundZero_Main" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Level_GroundZero_1" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CutScene_GroundZero_Intro" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_GroundZero_Bridge" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_GroundZero_SingleWayDoor0" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_GroundZero_SmallBridge1" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_GroundZero_SmallBridge2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"Breakable_GroundzeroBreakWall_2" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"CutScene_CoachFirstMeet" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MapMarkerManager_Base" : {
+		"__type" : "Duckov.MiniMaps.MapMarkerManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"mainSceneName" : null,
+		"pois" : [
+			
+		]
+	}
+	},
+	"MapMarkerManager_Level_GroundZero_Main" : {
+		"__type" : "Duckov.MiniMaps.MapMarkerManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"mainSceneName" : null,
+		"pois" : [
+			
+		]
+	}
+	},
+	"StockShop_Merchant_Equipment" : {
+		"__type" : "Duckov.Economy.StockShop+SaveData,Assembly-CSharp",
+		"value" : {
+		"lastTimeRefreshedStock" : 5250592629218458714,
+		"stockCounts" : [
+			{
+				"itemTypeID" : 32,
+				"stock" : 3
+			},{
+				"itemTypeID" : 33,
+				"stock" : 3
+			},{
+				"itemTypeID" : 2,
+				"stock" : 3
+			},{
+				"itemTypeID" : 34,
+				"stock" : 2
+			},{
+				"itemTypeID" : 35,
+				"stock" : 2
+			},{
+				"itemTypeID" : 36,
+				"stock" : 3
+			},{
+				"itemTypeID" : 37,
+				"stock" : 3
+			},{
+				"itemTypeID" : 38,
+				"stock" : 3
+			},{
+				"itemTypeID" : 39,
+				"stock" : 2
+			},{
+				"itemTypeID" : 40,
+				"stock" : 2
+			},{
+				"itemTypeID" : 41,
+				"stock" : 3
+			},{
+				"itemTypeID" : 42,
+				"stock" : 3
+			},{
+				"itemTypeID" : 43,
+				"stock" : 3
+			},{
+				"itemTypeID" : 44,
+				"stock" : 2
+			},{
+				"itemTypeID" : 45,
+				"stock" : 2
+			},{
+				"itemTypeID" : 46,
+				"stock" : 2
+			},{
+				"itemTypeID" : 138,
+				"stock" : 2
+			},{
+				"itemTypeID" : 718,
+				"stock" : 1
+			},{
+				"itemTypeID" : 444,
+				"stock" : 1
+			},{
+				"itemTypeID" : 25,
+				"stock" : 1
+			},{
+				"itemTypeID" : 766,
+				"stock" : 1
+			},{
+				"itemTypeID" : 679,
+				"stock" : 1
+			}
+		]
+	}
+	},
+	"StockShop_Merchant_Weapon" : {
+		"__type" : "Duckov.Economy.StockShop+SaveData,Assembly-CSharp",
+		"value" : {
+		"lastTimeRefreshedStock" : 5250592654324282026,
+		"stockCounts" : [
+			{
+				"itemTypeID" : 877,
+				"stock" : 1
+			},{
+				"itemTypeID" : 248,
+				"stock" : 1
+			},{
+				"itemTypeID" : 254,
+				"stock" : 1
+			},{
+				"itemTypeID" : 357,
+				"stock" : 1
+			},{
+				"itemTypeID" : 252,
+				"stock" : 0
+			},{
+				"itemTypeID" : 659,
+				"stock" : 1
+			},{
+				"itemTypeID" : 240,
+				"stock" : 1
+			},{
+				"itemTypeID" : 250,
+				"stock" : 1
+			},{
+				"itemTypeID" : 260,
+				"stock" : 1
+			},{
+				"itemTypeID" : 656,
+				"stock" : 1
+			},{
+				"itemTypeID" : 657,
+				"stock" : 1
+			},{
+				"itemTypeID" : 734,
+				"stock" : 1
+			},{
+				"itemTypeID" : 735,
+				"stock" : 1
+			},{
+				"itemTypeID" : 652,
+				"stock" : 1
+			},{
+				"itemTypeID" : 658,
+				"stock" : 1
+			},{
+				"itemTypeID" : 683,
+				"stock" : 1
+			},{
+				"itemTypeID" : 262,
+				"stock" : 1
+			},{
+				"itemTypeID" : 655,
+				"stock" : 1
+			},{
+				"itemTypeID" : 736,
+				"stock" : 1
+			},{
+				"itemTypeID" : 242,
+				"stock" : 1
+			},{
+				"itemTypeID" : 256,
+				"stock" : 1
+			},{
+				"itemTypeID" : 258,
+				"stock" : 1
+			},{
+				"itemTypeID" : 653,
+				"stock" : 1
+			},{
+				"itemTypeID" : 654,
+				"stock" : 1
+			},{
+				"itemTypeID" : 681,
+				"stock" : 1
+			},{
+				"itemTypeID" : 682,
+				"stock" : 1
+			},{
+				"itemTypeID" : 733,
+				"stock" : 1
+			},{
+				"itemTypeID" : 737,
+				"stock" : 1
+			},{
+				"itemTypeID" : 238,
+				"stock" : 1
+			},{
+				"itemTypeID" : 244,
+				"stock" : 1
+			},{
+				"itemTypeID" : 246,
+				"stock" : 1
+			},{
+				"itemTypeID" : 327,
+				"stock" : 1
+			},{
+				"itemTypeID" : 437,
+				"stock" : 1
+			},{
+				"itemTypeID" : 680,
+				"stock" : 1
+			},{
+				"itemTypeID" : 407,
+				"stock" : 1
+			},{
+				"itemTypeID" : 788,
+				"stock" : 1
+			},{
+				"itemTypeID" : 786,
+				"stock" : 1
+			},{
+				"itemTypeID" : 787,
+				"stock" : 1
+			},{
+				"itemTypeID" : 780,
+				"stock" : 1
+			},{
+				"itemTypeID" : 781,
+				"stock" : 1
+			},{
+				"itemTypeID" : 782,
+				"stock" : 1
+			},{
+				"itemTypeID" : 783,
+				"stock" : 1
+			},{
+				"itemTypeID" : 784,
+				"stock" : 1
+			},{
+				"itemTypeID" : 785,
+				"stock" : 1
+			},{
+				"itemTypeID" : 67,
+				"stock" : 3
+			},{
+				"itemTypeID" : 594,
+				"stock" : 5
+			},{
+				"itemTypeID" : 595,
+				"stock" : 4
+			},{
+				"itemTypeID" : 688,
+				"stock" : 2
+			},{
+				"itemTypeID" : 597,
+				"stock" : 2
+			},{
+				"itemTypeID" : 602,
+				"stock" : 2
+			},{
+				"itemTypeID" : 691,
+				"stock" : 2
+			},{
+				"itemTypeID" : 603,
+				"stock" : 5
+			},{
+				"itemTypeID" : 604,
+				"stock" : 4
+			},{
+				"itemTypeID" : 692,
+				"stock" : 2
+			},{
+				"itemTypeID" : 693,
+				"stock" : 2
+			},{
+				"itemTypeID" : 694,
+				"stock" : 1
+			},{
+				"itemTypeID" : 695,
+				"stock" : 2
+			},{
+				"itemTypeID" : 612,
+				"stock" : 5
+			},{
+				"itemTypeID" : 613,
+				"stock" : 4
+			},{
+				"itemTypeID" : 696,
+				"stock" : 2
+			},{
+				"itemTypeID" : 697,
+				"stock" : 2
+			},{
+				"itemTypeID" : 698,
+				"stock" : 1
+			},{
+				"itemTypeID" : 621,
+				"stock" : 5
+			},{
+				"itemTypeID" : 622,
+				"stock" : 4
+			},{
+				"itemTypeID" : 700,
+				"stock" : 2
+			},{
+				"itemTypeID" : 701,
+				"stock" : 2
+			},{
+				"itemTypeID" : 702,
+				"stock" : 1
+			},{
+				"itemTypeID" : 630,
+				"stock" : 5
+			},{
+				"itemTypeID" : 631,
+				"stock" : 4
+			},{
+				"itemTypeID" : 704,
+				"stock" : 2
+			},{
+				"itemTypeID" : 633,
+				"stock" : 2
+			},{
+				"itemTypeID" : 638,
+				"stock" : 2
+			},{
+				"itemTypeID" : 707,
+				"stock" : 2
+			},{
+				"itemTypeID" : 640,
+				"stock" : 1
+			},{
+				"itemTypeID" : 708,
+				"stock" : 1
+			},{
+				"itemTypeID" : 709,
+				"stock" : 1
+			},{
+				"itemTypeID" : 710,
+				"stock" : 1
+			},{
+				"itemTypeID" : 452,
+				"stock" : 1
+			},{
+				"itemTypeID" : 465,
+				"stock" : 1
+			},{
+				"itemTypeID" : 467,
+				"stock" : 1
+			},{
+				"itemTypeID" : 472,
+				"stock" : 1
+			},{
+				"itemTypeID" : 474,
+				"stock" : 1
+			},{
+				"itemTypeID" : 480,
+				"stock" : 1
+			},{
+				"itemTypeID" : 482,
+				"stock" : 1
+			},{
+				"itemTypeID" : 488,
+				"stock" : 1
+			},{
+				"itemTypeID" : 490,
+				"stock" : 1
+			},{
+				"itemTypeID" : 514,
+				"stock" : 1
+			},{
+				"itemTypeID" : 515,
+				"stock" : 1
+			},{
+				"itemTypeID" : 531,
+				"stock" : 1
+			},{
+				"itemTypeID" : 533,
+				"stock" : 1
+			},{
+				"itemTypeID" : 536,
+				"stock" : 1
+			},{
+				"itemTypeID" : 537,
+				"stock" : 1
+			},{
+				"itemTypeID" : 543,
+				"stock" : 1
+			},{
+				"itemTypeID" : 546,
+				"stock" : 1
+			},{
+				"itemTypeID" : 553,
+				"stock" : 1
+			},{
+				"itemTypeID" : 556,
+				"stock" : 1
+			},{
+				"itemTypeID" : 570,
+				"stock" : 1
+			},{
+				"itemTypeID" : 571,
+				"stock" : 1
+			},{
+				"itemTypeID" : 572,
+				"stock" : 1
+			},{
+				"itemTypeID" : 573,
+				"stock" : 1
+			},{
+				"itemTypeID" : 578,
+				"stock" : 1
+			},{
+				"itemTypeID" : 580,
+				"stock" : 1
+			},{
+				"itemTypeID" : 455,
+				"stock" : 1
+			},{
+				"itemTypeID" : 468,
+				"stock" : 1
+			},{
+				"itemTypeID" : 481,
+				"stock" : 1
+			},{
+				"itemTypeID" : 485,
+				"stock" : 1
+			},{
+				"itemTypeID" : 509,
+				"stock" : 1
+			},{
+				"itemTypeID" : 453,
+				"stock" : 1
+			},{
+				"itemTypeID" : 455,
+				"stock" : 1
+			},{
+				"itemTypeID" : 456,
+				"stock" : 1
+			},{
+				"itemTypeID" : 460,
+				"stock" : 1
+			},{
+				"itemTypeID" : 463,
+				"stock" : 1
+			},{
+				"itemTypeID" : 464,
+				"stock" : 1
+			},{
+				"itemTypeID" : 466,
+				"stock" : 1
+			},{
+				"itemTypeID" : 712,
+				"stock" : 1
+			},{
+				"itemTypeID" : 468,
+				"stock" : 1
+			},{
+				"itemTypeID" : 469,
+				"stock" : 1
+			},{
+				"itemTypeID" : 473,
+				"stock" : 1
+			},{
+				"itemTypeID" : 713,
+				"stock" : 1
+			},{
+				"itemTypeID" : 475,
+				"stock" : 1
+			},{
+				"itemTypeID" : 476,
+				"stock" : 1
+			},{
+				"itemTypeID" : 477,
+				"stock" : 1
+			},{
+				"itemTypeID" : 481,
+				"stock" : 1
+			},{
+				"itemTypeID" : 714,
+				"stock" : 1
+			},{
+				"itemTypeID" : 484,
+				"stock" : 1
+			},{
+				"itemTypeID" : 485,
+				"stock" : 1
+			},{
+				"itemTypeID" : 489,
+				"stock" : 1
+			},{
+				"itemTypeID" : 715,
+				"stock" : 1
+			},{
+				"itemTypeID" : 493,
+				"stock" : 1
+			},{
+				"itemTypeID" : 584,
+				"stock" : 1
+			},{
+				"itemTypeID" : 716,
+				"stock" : 1
+			},{
+				"itemTypeID" : 508,
+				"stock" : 1
+			},{
+				"itemTypeID" : 509,
+				"stock" : 1
+			},{
+				"itemTypeID" : 510,
+				"stock" : 1
+			},{
+				"itemTypeID" : 511,
+				"stock" : 1
+			},{
+				"itemTypeID" : 532,
+				"stock" : 1
+			},{
+				"itemTypeID" : 534,
+				"stock" : 1
+			},{
+				"itemTypeID" : 538,
+				"stock" : 1
+			},{
+				"itemTypeID" : 544,
+				"stock" : 1
+			},{
+				"itemTypeID" : 547,
+				"stock" : 1
+			},{
+				"itemTypeID" : 554,
+				"stock" : 1
+			},{
+				"itemTypeID" : 557,
+				"stock" : 1
+			},{
+				"itemTypeID" : 568,
+				"stock" : 1
+			},{
+				"itemTypeID" : 574,
+				"stock" : 1
+			},{
+				"itemTypeID" : 576,
+				"stock" : 1
+			},{
+				"itemTypeID" : 577,
+				"stock" : 1
+			},{
+				"itemTypeID" : 457,
+				"stock" : 1
+			},{
+				"itemTypeID" : 458,
+				"stock" : 1
+			},{
+				"itemTypeID" : 459,
+				"stock" : 1
+			},{
+				"itemTypeID" : 462,
+				"stock" : 1
+			},{
+				"itemTypeID" : 470,
+				"stock" : 1
+			},{
+				"itemTypeID" : 471,
+				"stock" : 1
+			},{
+				"itemTypeID" : 478,
+				"stock" : 1
+			},{
+				"itemTypeID" : 479,
+				"stock" : 1
+			},{
+				"itemTypeID" : 487,
+				"stock" : 1
+			},{
+				"itemTypeID" : 516,
+				"stock" : 1
+			},{
+				"itemTypeID" : 539,
+				"stock" : 1
+			},{
+				"itemTypeID" : 548,
+				"stock" : 1
+			},{
+				"itemTypeID" : 569,
+				"stock" : 1
+			},{
+				"itemTypeID" : 579,
+				"stock" : 1
+			},{
+				"itemTypeID" : 651,
+				"stock" : 1
+			},{
+				"itemTypeID" : 444,
+				"stock" : 1
+			},{
+				"itemTypeID" : 660,
+				"stock" : 2
+			}
+		]
+	}
+	},
+	"Breakable_GroundzeroBreakWall_1" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"Breakable_GroundzeroBreakWall_3" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Level_HiddenWarehouse_Main" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"MultiSceneCore_Visited_Level_HiddenWarehouse" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"ConstructionSite_HiddenWarehouse_Bridge" : {
+		"__type" : "bool",
+		"value" : false
+	},
+	"MultiSceneCore_Visited_Level_GroundZero_Cave" : {
+		"__type" : "bool",
+		"value" : true
+	},
+	"StockShop_Merchant_Mud" : {
+		"__type" : "Duckov.Economy.StockShop+SaveData,Assembly-CSharp",
+		"value" : {
+		"lastTimeRefreshedStock" : 0,
+		"stockCounts" : [
+			{
+				"itemTypeID" : 136,
+				"stock" : 0
+			},{
+				"itemTypeID" : 137,
+				"stock" : 0
+			},{
+				"itemTypeID" : 398,
+				"stock" : 0
+			},{
+				"itemTypeID" : 408,
+				"stock" : 0
+			},{
+				"itemTypeID" : 409,
+				"stock" : 0
+			},{
+				"itemTypeID" : 438,
+				"stock" : 0
+			},{
+				"itemTypeID" : 797,
+				"stock" : 0
+			},{
+				"itemTypeID" : 798,
+				"stock" : 0
+			},{
+				"itemTypeID" : 800,
+				"stock" : 0
+			},{
+				"itemTypeID" : 856,
+				"stock" : 0
+			},{
+				"itemTypeID" : 872,
+				"stock" : 0
+			},{
+				"itemTypeID" : 875,
+				"stock" : 0
+			},{
+				"itemTypeID" : 882,
+				"stock" : 0
+			}
+		]
+	}
+	},
+	"MapMarkerManager_Level_HiddenWarehouse_Main" : {
+		"__type" : "Duckov.MiniMaps.MapMarkerManager+SaveData,Assembly-CSharp",
+		"value" : {
+		"mainSceneName" : null,
+		"pois" : [
+			
+		]
+	}
+	}
+}

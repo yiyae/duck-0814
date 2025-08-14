@@ -1,0 +1,77 @@
+{
+	"Audio\/MusicVolume" : {
+		"__type" : "float",
+		"value" : 1
+	},
+	"Audio\/SFXVolume" : {
+		"__type" : "float",
+		"value" : 1
+	},
+	"Audio\/MasterVolume" : {
+		"__type" : "float",
+		"value" : 0
+	},
+	"GrassSettings" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"EdgeLightSetting" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"MoveDirModeSettings" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"ShadowSetting" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"HBAOSettings" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"SoftShadowSettings" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"RunInputModeSettings" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"SunFogSetting" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"GSyncSetting" : {
+		"__type" : "int",
+		"value" : 0
+	},
+	"FrameRateSetting" : {
+		"__type" : "int",
+		"value" : 4
+	},
+	"ScreenMode" : {
+		"__type" : "ResolutionSetter+screenModes,Assembly-CSharp",
+		"value" : 1
+	},
+	"MouseSensitivity" : {
+		"__type" : "float",
+		"value" : 6.9
+	},
+	"ScrollWheelBehaviour" : {
+		"__type" : "ScrollWheelBehaviour+Behaviour,Assembly-CSharp",
+		"value" : 0
+	},
+	"UIShadow" : {
+		"__type" : "bool",
+		"value" : false
+	},
+	"Resolution" : {
+		"__type" : "DuckovResolution,Assembly-CSharp",
+		"value" : {
+			"height" : 1080,
+			"width" : 1920
+		}
+	}
+}
